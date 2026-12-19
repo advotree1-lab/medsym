@@ -1,0 +1,6 @@
+{
+  "name": "MEDIKYNE",
+  "description": "Clinical Intelligence. Grounded in Evidence. An evolving clinical AI copilot initiative designed around transparent, evidence-informed medical reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
